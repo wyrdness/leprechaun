@@ -1,10 +1,8 @@
 {
-  "category": "FAE_FOLKLORE",
-
   "meta": {
     "version": "1.0.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-01-14",
+    "last_updated": "2026-02-13",
     "repository": "https://github.com/wyrdness/leprechaun",
     "maintainers": [
       {
@@ -18,353 +16,111 @@
       "content": "CC-BY-4.0"
     }
   },
-
   "phenomenon": {
     "id": "leprechaun",
     "name": "Leprechaun",
-    "aliases": [
-      {
-        "name": "Leipreachán",
-        "language": "Irish Gaelic",
-        "meaning": "Original Irish term"
-      },
-      {
-        "name": "Leath bhrogan",
-        "language": "Irish",
-        "meaning": "One-shoe maker (possible etymology)"
-      },
-      {
-        "name": "Luchorpán",
-        "language": "Old Irish",
-        "meaning": "Small body"
-      }
-    ],
-    "category": "FAE_FOLKLORE",
-    "subcategory": "Irish Fairy",
+    "aliases": [],
+    "category": "|_BROADER_IRISH_FAIRY_FOLK_|",
+    "subcategory": "Solitary Fairy",
     "tags": [
-      "irish-folklore",
-      "solitary-fairy",
-      "cobbler",
-      "treasure",
-      "trickster",
-      "pot-of-gold",
-      "commercialized",
-      "st-patricks-day"
+      "folklore",
+      "mythology"
     ],
-    "status": "traditional_folklore",
+    "status": "documented",
     "description": {
-      "summary": "Small fairy from Irish folklore, known as a cobbler who guards hidden treasure, particularly the pot of gold at rainbow's end.",
-      "full": "The leprechaun is a small fairy from Irish folklore, typically depicted as a small old man (2-3 feet tall) dressed traditionally in green (modern) or red/brown (original), with a beard and buckled shoes. Leprechauns are cobblers by trade, solitary fairies who make shoes for other fairies. They are famous for guarding hidden treasure, especially the legendary pot of gold at the rainbow's end. If captured, a leprechaun may grant three wishes or reveal the location of his gold in exchange for freedom, but they are extremely cunning tricksters who invariably escape. They are mischievous, drink heavily (poitín), and play tricks on humans. Modern depictions (especially Irish-American) have heavily commercialized and stereotyped the leprechaun, particularly as a St. Patrick's Day symbol, though the original folklore presents a more sinister trickster figure."
+      "summary": "The leprechaun is a small fairy from Irish folklore, typically depicted as a small old man (2-3 feet tall) dressed in green (modern) or red/brown (original), with a beard and buckled shoes.",
+      "full": "The leprechaun is a small fairy from Irish folklore, typically depicted as a small old man (2-3 feet tall) dressed in green (modern) or red/brown (original), with a beard and buckled shoes. Leprechauns are **cobblers by trade**, solitary fairies who make shoes for other fairies. They are famous for guarding hidden treasure, especially the legendary **pot of gold at the rainbow's end**. If captured, a leprechaun may grant three wishes or reveal the location of his gold in exchange for freedom, but they are **extremely cunning tricksters** who invariably escape. Leprechauns are mischievous, drink heavily (poitín), and play tricks on humans. Modern depictions have heavily commercialized and stereotyped the leprechaun, particularly as a St. Patrick's Day symbol, though the original folklore presents a more sinister trickster figure. > ⚠️ **Cultural Sensitivity**: Modern commercialized leprechauns are heavily stereotyped. The original Irish folklore is more nuanced and complex."
     },
     "etymology": {
-      "origin": "From Irish 'leipreachán', possibly from Old Irish 'luchorpán' (small body) or 'leath bhrogan' (one-shoe maker/cobbler)",
-      "meaning": "Small-bodied or cobbler",
-      "first_use": "Medieval Irish literature"
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
     }
   },
-
   "classification": {
     "taxonomy": {
-      "category": "FAE_FOLKLORE",
-      "type": "Irish Fairy",
-      "subtype": "Solitary Fairy",
-      "variant": "Irish"
+      "category": "|_BROADER_IRISH_FAIRY_FOLK_|",
+      "type": "Solitary Fairy",
+      "subtype": "Unknown",
+      "variant": "Unknown"
     },
-    "related_phenomena": [
-      {
-        "id": "clurichaun",
-        "name": "Clurichaun",
-        "relationship": "cousin",
-        "description": "Related fairy, some say nighttime form of leprechaun"
-      },
-      {
-        "id": "far-darrig",
-        "name": "Far Darrig",
-        "relationship": "related_fairy",
-        "description": "Another Irish solitary fairy"
-      },
-      {
-        "id": "fairies",
-        "name": "Irish Fairies",
-        "relationship": "parent_category",
-        "description": "Broader category of Irish fairy folk"
-      }
-    ]
+    "related_phenomena": []
   },
-
   "characteristics": {
     "physical": {
-      "height": {
-        "min": 0.6,
-        "max": 0.9,
-        "unit": "meters",
-        "notes": "2-3 feet tall, small old man"
-      },
-      "coloration": [
-        "Green suit (modern stereotype)",
-        "Red coat (original folklore)",
-        "Brown clothing (traditional)"
-      ],
-      "features": [
-        {
-          "feature": "Old man appearance",
-          "description": "Wizened, elderly appearance despite being fairy",
-          "frequency": "always"
-        },
-        {
-          "feature": "Beard",
-          "description": "Usually bearded",
-          "frequency": "very common"
-        },
-        {
-          "feature": "Buckled shoes",
-          "description": "Distinctive buckled shoes (cobbler's pride)",
-          "frequency": "common"
-        },
-        {
-          "feature": "Hat",
-          "description": "Often depicted with tall hat or cocked hat",
-          "frequency": "common"
-        },
-        {
-          "feature": "Green clothing",
-          "description": "Modern stereotype; originally red or brown",
-          "frequency": "modern depiction"
-        }
-      ],
-      "morphology": "Small elderly man, well-dressed in traditional or folkloric Irish clothing"
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
     },
-    "abilities": [
-      {
-        "ability": "Cobbling",
-        "description": "Expert shoemaker, makes fairy shoes",
-        "frequency": "always",
-        "evidence_level": "folklore"
-      },
-      {
-        "ability": "Vanishing",
-        "description": "Disappears instantly if looked away from",
-        "frequency": "always",
-        "evidence_level": "folklore"
-      },
-      {
-        "ability": "Trickery",
-        "description": "Master of deception and misdirection",
-        "frequency": "always",
-        "evidence_level": "folklore"
-      },
-      {
-        "ability": "Grant wishes",
-        "description": "May grant three wishes if captured (usually with trick)",
-        "frequency": "when captured",
-        "evidence_level": "folklore"
-      },
-      {
-        "ability": "Treasure knowledge",
-        "description": "Knows location of hidden gold",
-        "frequency": "always",
-        "evidence_level": "folklore"
-      }
-    ],
+    "abilities": [],
     "behavior": {
-      "activity_period": "any time",
-      "disposition": "mischievous trickster",
-      "social_structure": "solitary",
-      "occupation": "Cobbler for fairies",
-      "patterns": [
-        "Works alone on shoes",
-        "Guards hidden treasure",
-        "Tricks humans who try to capture him",
-        "Drinks heavily (poitín)",
-        "Mischievous pranks",
-        "Always escapes captivity"
-      ]
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
     }
   },
-
-  "treasure_legend": {
-    "pot_of_gold": {
-      "description": "Legendary treasure guarded by leprechauns",
-      "location": "At the end of rainbow (impossible to reach)",
-      "contents": "Pot filled with gold coins",
-      "status": "Most famous element of leprechaun lore"
-    },
-    "capture_rules": {
-      "method": "Catch leprechaun, don't look away",
-      "reward": "Three wishes or location of gold",
-      "warning": "Leprechaun will always trick you and escape",
-      "note": "Stories invariably end with leprechaun escaping and human left with nothing"
-    },
-    "hidden_treasure": {
-      "belief": "Leprechauns know location of ancient buried gold",
-      "origin": "Treasure buried by Danes and other invaders",
-      "guardianship": "Leprechauns guard these treasures"
-    }
-  },
-
-  "cultural": {
-    "folklore": {
-      "traditions": [
-        "Irish fairy lore",
-        "Solitary fairy traditions",
-        "Cobbler folklore",
-        "Treasure hunt stories"
-      ],
-      "beliefs": [
-        "Leprechauns are solitary fairies",
-        "They make shoes for other fairies",
-        "Guard hidden treasure",
-        "Can be forced to reveal gold if caught",
-        "Will always escape through trickery",
-        "Drink poitín (Irish moonshine)",
-        "Mischievous but not evil"
-      ],
-      "how_to_catch": [
-        "Sneak up while leprechaun is cobbling (makes noise)",
-        "Grab firmly and don't let go",
-        "Never take eyes off leprechaun (will vanish)",
-        "Demand treasure or wishes",
-        "Expect to be tricked (stories always end this way)"
-      ]
-    },
-    "original_depiction": {
-      "temperament": "More sinister trickster than cute modern version",
-      "appearance": "Red or brown clothing, not green",
-      "behavior": "Cunning, sometimes mean-spirited",
-      "role": "Fairy cobbler, treasure guardian, trickster"
-    },
-    "modern_commercialization": {
-      "description": "Heavily commercialized, especially in Irish-American culture",
-      "symbols": [
-        "St. Patrick's Day mascot",
-        "Lucky Charms cereal mascot",
-        "Irish tourism symbol",
-        "Generic 'Irish' stereotype"
-      ],
-      "changes_from_original": [
-        "Green clothing (originally red/brown)",
-        "Cute, friendly (originally trickster)",
-        "Sanitized for commercial appeal",
-        "Associated with luck (not traditional)",
-        "Four-leaf clover association (not original)"
-      ],
-      "concerns": [
-        "Cultural stereotyping",
-        "Commercialization of Irish culture",
-        "Loss of original folklore nuance",
-        "Reductive representation"
-      ]
-    },
-    "popular_culture": {
-      "literature": [
-        "Traditional Irish folk tales",
-        "W.B. Yeats fairy tale collections",
-        "Numerous modern children's books"
-      ],
-      "film_tv": [
-        "Darby O'Gill and the Little People (1959)",
-        "Lucky Charms commercials (mascot)",
-        "Leprechaun horror film series (1993-)",
-        "Countless St. Patrick's Day media"
-      ],
-      "commercial": [
-        "Lucky Charms cereal (since 1964)",
-        "Notre Dame Fighting Irish mascot",
-        "Countless St. Patrick's Day merchandise"
-      ]
-    },
-    "cultural_sensitivity": {
-      "note": "Leprechaun imagery can be seen as stereotyping of Irish culture",
-      "considerations": [
-        "Modern commercialized version vs. authentic folklore",
-        "Irish-American vs. Irish perspectives",
-        "Stereotyping concerns (Irish = leprechauns/drinking)",
-        "Respectful engagement with Irish culture"
-      ]
-    }
-  },
-
   "distribution": {
     "range": {
-      "description": "Irish folklore, particularly rural Ireland",
-      "continents": ["Europe"],
-      "countries": ["Ireland"],
-      "regions": [
-        "Throughout Ireland",
-        "Particularly rural areas"
-      ]
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
     },
-    "cultural_spread": {
-      "primary": "Ireland (authentic folklore)",
-      "secondary": "Irish diaspora (especially Irish-American communities)",
-      "commercial": "Worldwide through commercialization and St. Patrick's Day"
+    "hotspots": [],
+    "temporal": {
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
     }
   },
-
   "history": {
     "origins": {
-      "cultural_roots": "Irish fairy folklore, solitary fairy traditions",
-      "earliest_accounts": "Medieval Irish literature",
-      "folklore_connections": "Part of broader Irish fairy belief system"
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
     },
-    "timeline": [
-      {
-        "date": "Medieval period",
-        "event": "Early leprechaun references",
-        "significance": "Appears in Irish literature and folklore",
-        "source": "Irish manuscripts"
-      },
-      {
-        "date": "1800s",
-        "event": "Folklore collection and documentation",
-        "significance": "Irish folklorists record leprechaun traditions",
-        "source": "Folklore collections"
-      },
-      {
-        "date": "1959",
-        "event": "Darby O'Gill and the Little People",
-        "significance": "Disney film popularizes leprechauns in America",
-        "source": "Film"
-      },
-      {
-        "date": "1964",
-        "event": "Lucky Charms cereal introduced",
-        "significance": "Commercialization of leprechaun image",
-        "source": "General Mills"
-      },
-      {
-        "date": "Modern era",
-        "event": "St. Patrick's Day commercialization",
-        "significance": "Leprechaun becomes global Irish stereotype",
-        "source": "Popular culture"
-      }
-    ]
+    "timeline": []
   },
-
-  "sources": [
-    {
-      "id": "briggs-1976",
-      "type": "book",
-      "title": "A Dictionary of Fairies",
-      "authors": ["Katharine Briggs"],
-      "publication": "Penguin Books",
-      "date": "1976"
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
     },
-    {
-      "id": "yeats-1888",
-      "type": "book",
-      "title": "Fairy and Folk Tales of the Irish Peasantry",
-      "authors": ["W.B. Yeats"],
-      "publication": "Walter Scott",
-      "date": "1888"
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+  "theories": {
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
+  },
+  "cultural": {
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
     },
-    {
-      "id": "evans-wentz-1911",
-      "type": "book",
-      "title": "The Fairy-Faith in Celtic Countries",
-      "authors": ["W.Y. Evans-Wentz"],
-      "publication": "Oxford University Press",
-      "date": "1911"
+    "popular_culture": {
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
     }
-  ]
+  },
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
+  },
+  "sources": []
 }
