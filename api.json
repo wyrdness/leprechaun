@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/leprechaun",
     "maintainers": [
       {
@@ -16,111 +16,308 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "leprechaun",
     "name": "Leprechaun",
-    "aliases": [],
-    "category": "|_BROADER_IRISH_FAIRY_FOLK_|",
-    "subcategory": "Solitary Fairy",
-    "tags": [
-      "folklore",
-      "mythology"
+    "aliases": [
+      { "name": "leipreachán", "language": "Modern Irish" },
+      { "name": "luchorpán", "language": "Old Irish", "meaning": "supposed early form of the name; Old Irish lexicon term" },
+      { "name": "lupracán / luchrapán", "language": "Old/Middle Irish", "meaning": "variant Old/Middle Irish forms" },
+      { "name": "Cluricaune", "language": "Hiberno-English", "region": "Munster (Ireland)" },
+      { "name": "Luricawne", "language": "Hiberno-English", "region": "Kerry (Ireland)" },
+      { "name": "Lurikeen", "language": "Hiberno-English" }
     ],
-    "status": "documented",
+    "category": "FAE_FOLKLORE",
+    "subcategory": "Solitary Irish fairy / fairy-cobbler",
+    "tags": [
+      "ireland",
+      "fae",
+      "fairy",
+      "solitary-fairy",
+      "cobbler",
+      "shoemaker",
+      "gold",
+      "folklore"
+    ],
+    "status": "active",
     "description": {
-      "summary": "The leprechaun is a small fairy from Irish folklore, typically depicted as a small old man (2-3 feet tall) dressed in green (modern) or red/brown (original), with a beard and buckled shoes.",
-      "full": "The leprechaun is a small fairy from Irish folklore, typically depicted as a small old man (2-3 feet tall) dressed in green (modern) or red/brown (original), with a beard and buckled shoes. Leprechauns are **cobblers by trade**, solitary fairies who make shoes for other fairies. They are famous for guarding hidden treasure, especially the legendary **pot of gold at the rainbow's end**. If captured, a leprechaun may grant three wishes or reveal the location of his gold in exchange for freedom, but they are **extremely cunning tricksters** who invariably escape. Leprechauns are mischievous, drink heavily (poitín), and play tricks on humans. Modern depictions have heavily commercialized and stereotyped the leprechaun, particularly as a St. Patrick's Day symbol, though the original folklore presents a more sinister trickster figure. > ⚠️ **Cultural Sensitivity**: Modern commercialized leprechauns are heavily stereotyped. The original Irish folklore is more nuanced and complex."
+      "summary": "The leprechaun is a diminutive male solitary fairy of Irish folklore, traditionally portrayed as a shoemaker who guards a hidden hoard of gold. He is descended from Old Irish luchorpán, first attested in the 8th-century saga Echtra Fergusa maic Léti.",
+      "full": "The leprechaun (Modern Irish leipreachán; Old Irish luchorpán) is a diminutive male solitary fairy of Irish folklore. Traditionally he appears as a small bearded man wearing a coat and hat, working as a shoemaker — usually on a single shoe — and is associated with a hidden hoard of gold (in later tradition, the gold at the end of the rainbow). The leprechaun is classed as a solitary, rather than a trooping, fairy: he keeps to himself and is found alone. His earliest attestation is in the Old Irish saga Echtra Fergusa maic Léti ('The Adventure of Fergus son of Léti'), dated to the 8th century CE, in which a king of Ulster is captured by three lúchorpáin and granted three wishes. Before the 20th century the leprechaun was generally described as wearing red, not green; the modern green-clad image is a later development reflecting Ireland's national colour and 19th- and 20th-century cultural elaboration. Popular tradition holds that whoever catches a leprechaun and does not look away will be granted wishes or led to his gold; the leprechaun's stock-in-trade is to escape by trickery."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Anglo-Irish 'leprechaun' descends from Old Irish luchorpán / lupracán. One scholarly proposal is from lú ('small') + corp ('body'), so 'small-body'. A folk etymology from leith ('half') + bróg ('shoe / brogue') refers to the cobbler-of-one-shoe motif. A 2019 academic proposal by Mark Williams revives a suggestion of derivation from the Roman Luperci (Lupercalia).",
+      "meaning": "Most commonly glossed as 'small body' (from lú + corp).",
+      "first_use": "First attested in the Old Irish saga Echtra Fergusa maic Léti (8th century CE)."
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "|_BROADER_IRISH_FAIRY_FOLK_|",
-      "type": "Solitary Fairy",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "FAE_FOLKLORE",
+      "type": "Fairy",
+      "subtype": "Solitary fairy / fairy-cobbler",
+      "variant": "Irish (luchorpán tradition)"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "clurichaun", "name": "Clurichaun", "relationship": "related", "description": "Munster Irish solitary fairy associated with wine cellars; sometimes considered a drunken nocturnal version of the leprechaun" },
+      { "id": "far-darrig", "name": "Far Darrig", "relationship": "related", "description": "'Red man' solitary Irish fairy" },
+      { "id": "aos-si", "name": "Aos Sí", "relationship": "superset", "description": "Wider Irish fairy people; the trooping fairies, contrasted with the solitary leprechaun" },
+      { "id": "kobold", "name": "Kobold", "relationship": "similar", "description": "Germanic household / mine spirit cognate to the small-fairy tradition" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 0.3, "max": 0.9, "unit": "meters", "confidence": "low" },
+      "coloration": ["red (pre-20th-century tradition)", "green (modern cultural image)"],
+      "features": [
+        { "feature": "Diminutive male body", "description": "Small bearded man, traditionally only knee-high or thereabouts", "frequency": "always" },
+        { "feature": "Red coat and breeches (older tradition)", "description": "In Samuel Lover's 1831 description, 'a red square-cut coat, richly laced with gold, and inexpressibles of the same'; W. B. Yeats records northern leprechauns in military red coats with white breeches", "frequency": "common" },
+        { "feature": "Cocked hat", "description": "In Ulster tradition the leprechaun wears a cocked hat which he can use as a spinning-top", "frequency": "common" },
+        { "feature": "Cobbler's tools and a single shoe", "description": "Almost invariably found making or repairing a single shoe at the moment of capture", "frequency": "always" },
+        { "feature": "Hidden hoard of gold", "description": "Traditionally guards a crock or pot of gold; the modern image places it at the foot of the rainbow", "frequency": "always" }
+      ],
+      "morphology": "Small humanoid male fairy, anatomically modelled on a tiny old man."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Granting of wishes", "description": "If caught and not allowed to escape by trickery or distraction, the leprechaun must grant his captor (commonly three) wishes or reveal the location of his gold", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Trickery and escape", "description": "His characteristic strategy is to escape by causing the captor to look away — at which point he vanishes", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Cobbling", "description": "Known particularly as a maker or repairer of shoes, often working on only one shoe", "frequency": "always", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "neutral",
+      "social_structure": "solitary",
+      "habitat_preference": ["hedges and thickets", "lonely glens", "wells and springs", "old forts and raths"],
+      "diet": "Not consistently described; in some Munster tellings (especially of the related clurichaun) attached to wine cellars and stored drink",
+      "patterns": [
+        "Found alone, never in groups",
+        "Identified at the moment of capture by the sound of his cobbler's hammer",
+        "Bargains for release by offering wishes or gold",
+        "Vanishes if the captor's gaze is broken"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Native to the folklore of Ireland; the figure is a defining feature of Irish national folklore and has been transmitted globally through the Irish diaspora and through 20th- and 21st-century popular media.",
+      "continents": ["Europe", "global diaspora"],
+      "countries": ["Ireland"],
+      "regions": ["Ulster", "Munster", "Leinster", "Connacht"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Ulster (northern Ireland)",
+        "location": {
+          "description": "Northern Ireland and Donegal — region of the cocked-hat / red-coat tradition",
+          "country": "Ireland / United Kingdom",
+          "region": "Ulster"
+        },
+        "peak_period": "19th–20th century",
+        "notes": "W. B. Yeats's 'Fairy and Folk Tales of the Irish Peasantry' (1888) records distinctive Ulster leprechaun traditions, including the cocked-hat-as-spinning-top motif."
+      },
+      {
+        "name": "Kerry (Munster)",
+        "location": {
+          "description": "Kerry and surrounding Munster counties",
+          "country": "Ireland",
+          "region": "Munster"
+        },
+        "peak_period": "19th–20th century",
+        "notes": "Yeats records the Kerry Luricawne with seven rows of seven buttons on his coat."
+      },
+      {
+        "name": "Carrigogunnel, County Limerick",
+        "location": {
+          "description": "Carrigogunnel ('Rock of the Candle') near the village of Clarina, County Limerick",
+          "country": "Ireland",
+          "region": "Munster"
+        },
+        "peak_period": "19th century",
+        "notes": "Site of one of the best-known 19th-century leprechaun stories collected by T. Crofton Croker."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "8th century CE",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Old Irish saga Echtra Fergusa maic Léti"
+      },
+      "peak_activity_periods": [
+        { "period": "19th century", "description": "Major collection era: Croker, Lover, Yeats, Lady Wilde, McAnally and others record the figure in Hiberno-English." },
+        { "period": "20th–21st century", "description": "Globalisation of the figure as an Irish national symbol through emigration, St Patrick's Day iconography, advertising and film." }
+      ],
+      "seasonal_patterns": "Modern association with St Patrick's Day (17 March) is a 20th-century cultural-marketing development."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Native Gaelic Irish folklore tradition; the leprechaun belongs to the broader category of Irish fairy people (Aos Sí) but is distinguished as a solitary fairy.",
+      "earliest_accounts": "Echtra Fergusa maic Léti, an 8th-century Old Irish saga in which King Fergus of Ulster is captured by three lúchorpáin who grant him three wishes upon release.",
+      "folklore_connections": "Cognate to other small-fairy / household-spirit traditions of north-western Europe (kobold, brownie). Distinct from but sometimes conflated with the related Munster clurichaun and far darrig."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "8th century CE", "event": "Echtra Fergusa maic Léti — Old Irish saga in which King Fergus of Ulster is captured by three lúchorpáin who grant him three wishes; first known attestation of the figure", "significance": "Earliest documentation of the leprechaun in the Old Irish corpus", "source": "Wikipedia: Leprechaun" },
+      { "date": "1825", "event": "T. Crofton Croker publishes 'Fairy Legends and Traditions of the South of Ireland', containing influential leprechaun stories including those of Carrigogunnel", "significance": "Major early-19th-century English-language collection", "source": "Wikipedia: Leprechaun" },
+      { "date": "1831", "event": "Samuel Lover publishes 'Legends and Stories of Ireland', describing the leprechaun in 'a red square-cut coat, richly laced with gold'", "significance": "Canonical pre-modern description of leprechaun dress (red, not green)", "source": "Wikipedia: Leprechaun" },
+      { "date": "1888", "event": "William Butler Yeats publishes 'Fairy and Folk Tales of the Irish Peasantry', recording regional leprechaun variants (Ulster, Kerry)", "significance": "Standard Hiberno-English-language collection", "source": "Wikipedia: Leprechaun" }
+    ],
+    "modern_era": "In the 20th and 21st centuries the leprechaun has become Ireland's most globally recognisable folkloric figure, a fixture of St Patrick's Day iconography, marketing (e.g. General Mills' Lucky Charms cereal mascot, 1964), and a horror-film franchise (Leprechaun, 1993, with multiple sequels). Folklorists, including the Folklore Commission of Ireland, distinguish the modern commercialised image from the older Irish-language tradition."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "8th century CE", "latest": "modern" }
     },
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "leprechaun-evidence-echtra-fergus",
+        "type": "medieval saga",
+        "name": "Echtra Fergusa maic Léti (8th century CE)",
+        "date": "8th century CE",
+        "description": "Old Irish saga preserving the earliest known reference to the lúchorpáin / leprechauns, who capture and bargain with King Fergus of Ulster.",
+        "status": "verified",
+        "analysis": "Foundational manuscript witness for the leprechaun tradition, edited and published in modern editions of Old Irish literature.",
+        "source": "Wikipedia: Leprechaun"
+      },
+      {
+        "id": "leprechaun-evidence-yeats-1888",
+        "type": "folklore collection",
+        "name": "Fairy and Folk Tales of the Irish Peasantry — W. B. Yeats (1888)",
+        "date": "1888",
+        "description": "Yeats's anthology, drawing on earlier Irish folklorists, records regional leprechaun traditions including the Ulster cocked-hat variant and the Kerry Luricawne.",
+        "status": "verified",
+        "analysis": "Major late-19th-century English-language source for leprechaun tradition.",
+        "source": "Wikipedia: Leprechaun"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Solitary-fairy interpretation",
+        "description": "The leprechaun is a member of the wider Irish fairy people, distinguished as a solitary fairy and bearing a long, internally consistent body of folkloric attributes (cobbling, hidden gold, reversal of gaze).",
+        "proponents": ["Irish folklore tradition"],
+        "evidence_cited": ["Continuity from Old Irish luchorpán to modern leipreachán", "Regional consistency across Ulster, Munster and Connacht"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Folklore-as-folklore reading",
+        "description": "Mainstream folklorists treat the leprechaun as a literary and folkloric figure of Irish tradition, not a creature for which physical evidence is sought. The modern green-and-shamrocks image is identified as a 20th-century cultural-marketing invention layered over a much older red-coated tradition.",
+        "proponents": ["Folklore Commission of Ireland", "Academic Irish folklore scholarship"],
+        "evidence_cited": ["19th-century descriptions in red, not green", "Documented commercialisation of the figure for St Patrick's Day"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Irish solitary-fairy tradition",
+        "Aos Sí (the wider Irish fairy people)"
+      ],
+      "stories": [
+        "Echtra Fergusa maic Léti — Fergus son of Léti and the three lúchorpáin",
+        "Carrigogunnel ('Rock of the Candle'), County Limerick — Croker's 19th-century leprechaun tale",
+        "Numerous catch-and-release leprechaun tales recorded by Croker, Lover, Yeats, Lady Wilde and McAnally"
+      ],
+      "beliefs": "The leprechaun is approached in folk belief as a creature to be bargained with rather than worshipped: capture him, do not look away, demand the gold or a wish. Modern Irish folk practice does not generally treat him as a religious figure."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "T. Crofton Croker, 'Fairy Legends and Traditions of the South of Ireland' (1825)",
+        "Samuel Lover, 'Legends and Stories of Ireland' (1831)",
+        "Lady Wilde, 'Ancient Legends, Mystic Charms and Superstitions of Ireland' (1887)",
+        "W. B. Yeats, 'Fairy and Folk Tales of the Irish Peasantry' (1888)",
+        "D. R. McAnally, 'Irish Wonders' (1888)"
+      ],
+      "film_tv": [
+        "Darby O'Gill and the Little People (Walt Disney, 1959)",
+        "Finian's Rainbow (1968)",
+        "Leprechaun (horror franchise, 1993 onward)"
+      ],
       "games": [],
-      "other": []
+      "music": [],
+      "other": [
+        "Lucky Charms (General Mills) cereal mascot 'Lucky' (introduced 1964)",
+        "Notre Dame Fighting Irish leprechaun mascot (adopted 1965)",
+        "Recurring St Patrick's Day iconography"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "T. Crofton Croker", "affiliation": "Independent folklorist", "contribution": "Compiled 'Fairy Legends and Traditions of the South of Ireland' (1825), a major early-19th-century source on leprechaun and other Irish fairy lore", "period": "1820s–1840s" },
+      { "name": "W. B. Yeats", "affiliation": "Poet and folklorist", "contribution": "Compiled 'Fairy and Folk Tales of the Irish Peasantry' (1888), recording regional leprechaun variants", "period": "1880s–1890s" },
+      { "name": "Lady Jane Wilde", "affiliation": "Independent folklorist", "contribution": "Compiled 'Ancient Legends, Mystic Charms and Superstitions of Ireland' (1887)", "period": "1870s–1890s" }
+    ],
+    "organizations": [
+      { "name": "National Folklore Collection (Cnuasach Bhéaloideas Éireann), University College Dublin", "url": "https://www.ucd.ie/folklore/", "focus": "Major archival collection of Irish folklore, including leprechaun tradition" }
+    ],
+    "ongoing_studies": "Continuing scholarship in the National Folklore Collection (UCD) and in academic Irish folklore studies on the historical and modern leprechaun tradition."
   },
-  "sources": []
+
+  "sources": [
+    {
+      "id": "wikipedia-leprechaun",
+      "type": "website",
+      "title": "Leprechaun",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Leprechaun",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "yeats-1888",
+      "type": "book",
+      "title": "Fairy and Folk Tales of the Irish Peasantry",
+      "authors": ["William Butler Yeats"],
+      "publication": "Walter Scott (London)",
+      "date": "1888"
+    },
+    {
+      "id": "croker-1825",
+      "type": "book",
+      "title": "Fairy Legends and Traditions of the South of Ireland",
+      "authors": ["Thomas Crofton Croker"],
+      "publication": "John Murray",
+      "date": "1825"
+    },
+    {
+      "id": "lover-1831",
+      "type": "book",
+      "title": "Legends and Stories of Ireland",
+      "authors": ["Samuel Lover"],
+      "publication": "W. F. Wakeman (Dublin)",
+      "date": "1831"
+    },
+    {
+      "id": "wilde-1887",
+      "type": "book",
+      "title": "Ancient Legends, Mystic Charms and Superstitions of Ireland",
+      "authors": ["Lady Jane Wilde"],
+      "publication": "Ward and Downey",
+      "date": "1887"
+    }
+  ]
 }
